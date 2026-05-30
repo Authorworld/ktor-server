@@ -1,0 +1,7 @@
+.gradle
+build
+local.properties
+.idea
+*.log
+*.mv.db
+out
